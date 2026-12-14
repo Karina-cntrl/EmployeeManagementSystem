@@ -1,0 +1,10 @@
+# Java compiled files
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Mac OS
+.DS_Store
